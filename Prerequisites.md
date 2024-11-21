@@ -18,3 +18,4 @@ To setup the required tools on your Windows 10 or Windows 11 operaing system, fo
   - CPU with AVX/FMA support
     - To check if your CPU support AVX/FMA you can press **Win + R** then type **msinfo32** and press Enter. Check the CPU model and verify its features online.
 
+[Back to Home](Home)
