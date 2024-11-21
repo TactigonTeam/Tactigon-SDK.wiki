@@ -57,6 +57,4 @@ After copied the Mac address, go to **examples -> gesture** folder and you will 
 
 ![image](https://github.com/user-attachments/assets/6f015dfa-098a-4090-934d-32fb6da88091)
 
-
-
 [Back to Home](Home)
