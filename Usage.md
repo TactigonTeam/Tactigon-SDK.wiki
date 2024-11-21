@@ -21,7 +21,7 @@ After copied the Mac address, go to **examples -> speech** folder and you will f
 
 - Replace the mac addre to TSKIN_MAC 
 - Execute the program 
-- You will see **Tap and hold to enable listening mode** and the **options** on the terminal.
+- You will see **Single Tap to enable listening mode** and the **options** on the terminal.
 - Try with any option and you will see the transcription.
 
 ![image](https://github.com/user-attachments/assets/1311f5be-4400-4c93-a221-3a3474512c8e)
