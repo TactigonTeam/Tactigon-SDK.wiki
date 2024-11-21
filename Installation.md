@@ -1,4 +1,4 @@
-## Clone Tactigon SDK from Github to your computer
+## Clone Tactigon SDK 
 - Open this link with a new tab [Tactigon-SDK GitHub](https://github.com/TactigonTeam/Tactigon-SDK) and copy the URL for HTTPS.
 
 ![3](https://github.com/user-attachments/assets/8efbfa00-0cef-4011-819a-25438a57ee34)
