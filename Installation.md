@@ -17,11 +17,10 @@ source venv/bin/activate
 
 Depending on your installation (Linux, Raspberry, Mac users) you may need to use `python3` and `pip3` instead of `python` and `pip` respectively
 
-## Install Tactigon packages
+## Install Tactigon packages from PIP
 You can install all the Tactigon libraries into your Virtual Environment.
 
 ```
 pip install tactigon-gear
 pip install tactigon-speech
-
 ```
