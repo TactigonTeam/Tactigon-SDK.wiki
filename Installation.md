@@ -1,3 +1,4 @@
+## Create Virtual Environment
 It is recommended to create a dedicated python virtual environment and install the packages into the virtual environment:  
 
 To create a virtual environment, run the following code.
@@ -15,3 +16,12 @@ source venv/bin/activate
 ```
 
 Depending on your installation (Linux, Raspberry, Mac users) you may need to use `python3` and `pip3` instead of `python` and `pip` respectively
+
+## Install Tactigon packages
+You can install all the Tactigon libraries into your Virtual Environment.
+
+```
+pip install tactigon-gear
+pip install tactigon-speech
+
+```
