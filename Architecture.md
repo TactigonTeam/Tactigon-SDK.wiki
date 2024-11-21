@@ -8,3 +8,5 @@ Provided Tactigon Gear SDK is the implementation of Tactigon Gear environment cl
 Tactigon Gear SDK is used for collecting new raw data, send the data to server, ask server to train a model using the raw data, and download the model from server.
 
 Finally use the model for testing real-time gesture recognition.
+
+[Back to Home](Home)
