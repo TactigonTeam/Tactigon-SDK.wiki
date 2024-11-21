@@ -1,7 +1,6 @@
-## In order to use the Tactigon SDK the following prerequisites needs to be observed:
+# Prerequisites
 
-***
-
+In order to use the Tactigon SDK the following prerequisites needs to be observed:
 
 ## Instructions for Mac/Linux:
 To setup the required tools on your system, follow the steps below:
