@@ -27,7 +27,7 @@ For Windows users you can execute this command to activate the Virtual Environme
 
 Depending on your installation (Linux, Raspberry, Mac users) you may need to use `python3` and `pip3` instead of `python` and `pip` respectively
 
-## Install Tactigon packages from PIP
+## Install Tactigon packages
 You can install all the Tactigon libraries into your Virtual Environment.
 
 ```
