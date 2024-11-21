@@ -1,14 +1,20 @@
 In order to use the Tactigon SDK the following prerequisites needs to be observed:
 
-## Instructions for Mac/Linux:
+# Instructions for Mac/Linux:
 To setup the required tools on your system, follow the steps below:
 
 - Python 3.8 [Download Python 3.8](https://www.python.org/downloads/release/python-380/)
+
+![Screenshot 2024-11-21 162629](https://github.com/user-attachments/assets/dfca09bd-d96a-441a-9d8e-8bc88fb7a0b5)
+
 - CPU with AVX/FMA support
   - To check if your Mac supports AVX/FMA you can go to About This Mac and check CPU model. Check the CPU model and verify its features 
-## Instructions for Windows Users:
+# Instructions for Windows Users:
 To setup the required tools on your Windows 10 or Windows 11 operaing system, follow the steps below:
 - Python 3.8 [Download Python 3.8](https://www.python.org/downloads/release/python-380/)
+
+![Screenshot 2024-11-21 162629](https://github.com/user-attachments/assets/dfca09bd-d96a-441a-9d8e-8bc88fb7a0b5)
+
 - Microsoft C++ Build Tools 
 
 ![Screenshot 2024-11-21 162339](https://github.com/user-attachments/assets/5f6332f1-be2b-4fee-ad62-7feb734db710)
