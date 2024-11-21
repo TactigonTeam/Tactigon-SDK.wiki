@@ -1,3 +1,13 @@
+## Clone Tactigon SDK from Github to your computer
+- Open this link with a new tab [Tactigon-SDK GitHub](https://github.com/TactigonTeam/Tactigon-SDK) and copy the URL for HTTPS.
+
+![3](https://github.com/user-attachments/assets/34e654e9-88f0-4ef4-8aa9-a9783f0b7646)
+
+- Open the Command Line for Windows or Terminal for Mac/Linux and run following command.
+```
+git clone https://github.com/TactigonTeam/Tactigon-SDK.git
+```
+
 ## Create Virtual Environment
 It is recommended to create a dedicated python virtual environment and install the packages into the virtual environment:  
 
