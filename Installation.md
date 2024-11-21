@@ -1,0 +1,17 @@
+It is recommended to create a dedicated python virtual environment and install the packages into the virtual environment:  
+
+To create a virtual environment, run the following code.
+```
+python -m venv venv
+```
+
+If your operating system is MacOS or Linux you can activate the virtual environement by running this command.
+```
+.\venv\Scripts\activate
+```
+For Windows users you can execute this command to activate the Virtual Environment.
+```
+source venv/bin/activate
+```
+
+Depending on your installation (Linux, Raspberry, Mac users) you may need to use `python3` and `pip3` instead of `python` and `pip` respectively
