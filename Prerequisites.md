@@ -6,7 +6,7 @@ To setup the required tools on your system, follow the steps below:
 - Git [Download Git](https://git-scm.com/downloads)
 - Python 3.8 [Download Python 3.8](https://www.python.org/downloads/release/python-380/)
 - CPU with AVX/FMA support
-  - To check if your Mac supports AVX/FMA you can go to About This Mac and check CPU model. Check the CPU model and verify its features 
+  - To check if your Mac supports AVX/FMA you can go to About This Mac. Check the CPU model and verify its features online.
 
 # Instructions for Windows Users:
 To setup the required tools on your Windows 10 or Windows 11 operaing system, follow the steps below:
