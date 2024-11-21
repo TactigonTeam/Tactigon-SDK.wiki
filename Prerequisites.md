@@ -6,7 +6,8 @@ In order to use the Tactigon SDK the following prerequisites needs to be observe
 To setup the required tools on your system, follow the steps below:
 
 - Python 3.8 [Download Python 3.8](https://www.python.org/downloads/release/python-380/)
-
+- CPU with AVX/FMA support
+  - To check if your Mac supports AVX/FMA you can go to About This Mac and check CPU model. Check the CPU model and verify its features 
 ## Instructions for Windows Users:
 To setup the required tools on your Windows 10 or Windows 11 operaing system, follow the steps below:
 - Python 3.8 [Download Python 3.8](https://www.python.org/downloads/release/python-380/)
@@ -15,7 +16,7 @@ To setup the required tools on your Windows 10 or Windows 11 operaing system, fo
   - From the Visual Studio Installer, click Modify or select install for new installation.
   - Go to the individual components tab and install latest version 
     - MSVC v143 - VS 2022 C++ Build Tools x64/x86 _(is the latest version at the time of writing this documentation)_
-  - CPU with AVX/FMA support
-    - To check if your CPU support AVX/FMA you can press **Win + R** then type **msinfo32** and press Enter. Check the CPU model and verify its features online.
+- CPU with AVX/FMA support
+  - To check if your CPU support AVX/FMA you can press **Win + R** then type **msinfo32** and press Enter. Check the CPU model and verify its features online.
 
 [Back to Home](Home)
