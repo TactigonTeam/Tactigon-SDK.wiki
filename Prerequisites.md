@@ -1,5 +1,3 @@
-# Prerequisites
-
 In order to use the Tactigon SDK the following prerequisites needs to be observed:
 
 ## Instructions for Mac/Linux:
