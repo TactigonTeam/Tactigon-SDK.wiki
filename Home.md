@@ -7,7 +7,7 @@ Tactigon SDK enables the wearable device Tactigon Skin to connect to your python
   - [Content](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Home#content)
   - [1. Architecture](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Architecture)
   - [2. Prerequisites](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Prerequisites)
-  - [3. Prerequisites](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Installation)
+  - [3. Installation](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Installation)
   - [5. Licensing](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Licensing)
   - [6. Tactigon Skin](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Tactigon-Skin)
   - [7. Tactigon CLI instructions](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Tactigon-Cli)
