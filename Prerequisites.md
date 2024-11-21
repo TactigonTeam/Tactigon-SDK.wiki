@@ -19,10 +19,3 @@ To setup the required tools on your Windows 10 or Windows 11 operaing system, fo
   - CPU with AVX/FMA support
     - To check if your CPU support AVX/FMA you can press **Win + R** then type **msinfo32** and press Enter. Check the CPU model and verify its features online.
 
-It is recommended to create a dedicated python virtual environment and install the packages into the virtual environment:  
-```
-python -m venv venv
-pip install tactigon-gear
-```
-
-Depending on your installation (Linux, Raspberry, Mac users) you may need to use `python3` and `pip3` instead of `python` and `pip` respectively
