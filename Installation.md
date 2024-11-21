@@ -51,4 +51,12 @@ Before run any tactigon python files, we must find the mac address of the Tactig
 ## Run Tactigon Gear
 After copied the Mac address, go to **examples -> gesture** folder and you will find **app.py** file inside the gesure folder.
 
+- Replace the mac addre to TSKIN_MAC 
+- Execute the program 
+- You will see Angle value with roll, pitch, yaw
+
+![image](https://github.com/user-attachments/assets/6f015dfa-098a-4090-934d-32fb6da88091)
+
+
+
 [Back to Home](Home)
