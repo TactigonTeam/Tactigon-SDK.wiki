@@ -53,7 +53,7 @@ After copied the Mac address, go to **examples -> gesture** folder and you will 
 
 - Replace the mac addre to TSKIN_MAC 
 - Execute the program 
-- You will see Angle value with roll, pitch, yaw
+- You will see Angle values with roll, pitch, yaw on the terminal
 
 ![image](https://github.com/user-attachments/assets/6f015dfa-098a-4090-934d-32fb6da88091)
 
