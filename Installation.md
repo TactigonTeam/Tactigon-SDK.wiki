@@ -39,5 +39,16 @@ You can install all the Tactigon libraries into your Virtual Environment.
 pip install tactigon-gear
 pip install tactigon-speech
 ```
+## Scan for Tactigon Skin
+Before run any tactigon python files, we must find the mac address of the Tactigon Skin device.
+
+- Go to the **examples** folder and here you will see a pyton script for search Tactigon Skin devices.
+- Run the **scan.py** file and you will see all the mac addresses for each Tactigon Skin device.
+- Copy the mac address.
+
+![image](https://github.com/user-attachments/assets/487612bb-d632-4fb3-b24a-f475db8aa69c)
+
+## Run Tactigon Gear
+After copied the Mac address, go to **examples -> gesture** folder and you will find **app.py** file inside the gesure folder.
 
 [Back to Home](Home)
