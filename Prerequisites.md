@@ -3,24 +3,24 @@ In order to use the Tactigon SDK the following prerequisites needs to be observe
 # Instructions for Mac/Linux:
 To setup the required tools on your system, follow the steps below:
 
-- Git [Download Git](https://git-scm.com/downloads)
-- Python 3.8 [Download Python 3.8](https://www.python.org/downloads/release/python-380/)
 - CPU with AVX/FMA support
   - To check if your Mac supports **AVX/FMA** you can go to **About This Mac**. Check the CPU model and verify its features online.
+- Git [Download Git](https://git-scm.com/downloads)
+- Python 3.8 [Download Python 3.8](https://www.python.org/downloads/release/python-380/)
 
 # Instructions for Windows Users:
 To setup the required tools on your Windows 10 or Windows 11 operaing system, follow the steps below:
+- CPU with AVX/FMA support
+  - To check if your CPU support AVX/FMA you can press **Win + R** then type **msinfo32** and press Enter. Check the CPU model and verify its features online.
 - Git [Download Git](https://git-scm.com/downloads)
 - Python 3.8 [Download Python 3.8](https://www.python.org/downloads/release/python-380/)
 - Microsoft C++ Build Tools 
-
-![Screenshot 2024-11-21 162339](https://github.com/user-attachments/assets/5f6332f1-be2b-4fee-ad62-7feb734db710)
-
-  - Open the Visual Studio Installer on your system. if you do not have, [Download Visual Studio Installer](https://visualstudio.microsoft.com/downloads/)
+- Open the Visual Studio Installer on your system. if you do not have, [Download Visual Studio Installer](https://visualstudio.microsoft.com/downloads/)
   - From the Visual Studio Installer, click Modify or select install for new installation.
   - Go to the individual components tab and install latest version 
     - MSVC v143 - VS 2022 C++ Build Tools x64/x86 _(is the latest version at the time of writing this documentation)_
-- CPU with AVX/FMA support
-  - To check if your CPU support AVX/FMA you can press **Win + R** then type **msinfo32** and press Enter. Check the CPU model and verify its features online.
 
+![Screenshot 2024-11-21 162339](https://github.com/user-attachments/assets/5f6332f1-be2b-4fee-ad62-7feb734db710)
+
+  
 [Back to Home](Home)
