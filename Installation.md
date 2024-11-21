@@ -8,11 +8,11 @@ python -m venv venv
 
 If your operating system is MacOS or Linux you can activate the virtual environement by running this command.
 ```
-.\venv\Scripts\activate
+source venv/bin/activate
 ```
 For Windows users you can execute this command to activate the Virtual Environment.
 ```
-source venv/bin/activate
+.\venv\Scripts\activate
 ```
 
 Depending on your installation (Linux, Raspberry, Mac users) you may need to use `python3` and `pip3` instead of `python` and `pip` respectively
