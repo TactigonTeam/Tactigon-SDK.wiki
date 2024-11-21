@@ -1,7 +1,7 @@
 ## Clone Tactigon SDK from Github to your computer
 - Open this link with a new tab [Tactigon-SDK GitHub](https://github.com/TactigonTeam/Tactigon-SDK) and copy the URL for HTTPS.
 
-![3](https://github.com/user-attachments/assets/34e654e9-88f0-4ef4-8aa9-a9783f0b7646)
+![3](https://github.com/user-attachments/assets/8efbfa00-0cef-4011-819a-25438a57ee34)
 
 - Open the Command Line for Windows or Terminal for Mac/Linux and run following command.
 ```
