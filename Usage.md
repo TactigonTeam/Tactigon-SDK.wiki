@@ -26,3 +26,4 @@ After copied the Mac address, go to **examples -> speech** folder and you will f
 
 ![image](https://github.com/user-attachments/assets/1311f5be-4400-4c93-a221-3a3474512c8e)
 
+[Back to Home](Home)
