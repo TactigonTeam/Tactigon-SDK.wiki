@@ -7,6 +7,11 @@
 ```
 git clone https://github.com/TactigonTeam/Tactigon-SDK.git
 ```
+![4](https://github.com/user-attachments/assets/cb89ae59-c9ad-4fed-a987-a9f75bf95445)
+
+- Navigate to the Tactigon SDk folder and open the project with your favourite code editor.
+
+![image](https://github.com/user-attachments/assets/a48e0cf4-be53-4174-8e3d-310453a5fbe9)
 
 ## Create Virtual Environment
 It is recommended to create a dedicated python virtual environment and install the packages into the virtual environment:  
