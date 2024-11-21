@@ -12,8 +12,8 @@ To setup the required tools on your Windows 10 or Windows 11 operaing system, fo
 - Microsoft C++ Build Tools 
 
 ![Screenshot 2024-11-21 162339](https://github.com/user-attachments/assets/5f6332f1-be2b-4fee-ad62-7feb734db710)
-/release/vs_BuildTools.exe) 
-  - Open the Visual Studio Installer on your system. if you do not have, [Download Visual Studio Installer](https://aka.ms/vs/17
+
+  - Open the Visual Studio Installer on your system. if you do not have, [Download Visual Studio Installer](https://visualstudio.microsoft.com/downloads/)
   - From the Visual Studio Installer, click Modify or select install for new installation.
   - Go to the individual components tab and install latest version 
     - MSVC v143 - VS 2022 C++ Build Tools x64/x86 _(is the latest version at the time of writing this documentation)_
