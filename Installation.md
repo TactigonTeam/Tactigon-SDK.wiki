@@ -1,15 +1,15 @@
 ## Clone Tactigon SDK 
-- Open this link with a new tab [Tactigon-SDK GitHub](https://github.com/TactigonTeam/Tactigon-SDK) and copy the URL for HTTPS.
+1. Open this link with a new tab [Tactigon-SDK GitHub](https://github.com/TactigonTeam/Tactigon-SDK) and copy the URL for HTTPS.
 
 ![3](https://github.com/user-attachments/assets/8efbfa00-0cef-4011-819a-25438a57ee34)
 
-- Open the Command Line for Windows or Terminal for Mac/Linux and run following command.
+2. Open the Command Line for Windows or Terminal for Mac/Linux and run the following command.
 ```
 git clone https://github.com/TactigonTeam/Tactigon-SDK.git
 ```
 ![4](https://github.com/user-attachments/assets/cb89ae59-c9ad-4fed-a987-a9f75bf95445)
 
-- Navigate to the Tactigon SDk folder and open the project with your favourite code editor.
+3. Navigate to the Tactigon SDK folder and open the project with your favorite code editor.
 
 ![image](https://github.com/user-attachments/assets/a48e0cf4-be53-4174-8e3d-310453a5fbe9)
 
@@ -21,11 +21,11 @@ To create a virtual environment, run the following code.
 python -m venv venv
 ```
 
-If your operating system is MacOS or Linux you can activate the virtual environement by running this command.
+If your operating system is MacOS or Linux you can activate the virtual environment by running this command.
 ```
 source venv/bin/activate
 ```
-For Windows users you can execute this command to activate the Virtual Environment.
+For Windows users, you can execute this command to activate the Virtual Environment.
 ```
 .\venv\Scripts\activate
 ```
