@@ -26,4 +26,6 @@ After copied the Mac address, go to **examples -> speech** folder and you will f
 
 ![image](https://github.com/user-attachments/assets/88e7e5f5-1ae9-4a59-b7c1-8d505519b6d9)
 
+## Run Tactigon Braccio
+
 [Back to Home](Home)
