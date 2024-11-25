@@ -29,6 +29,8 @@ After copied the Mac address, go to **examples -> speech** folder and you will f
 ![image](https://github.com/user-attachments/assets/88e7e5f5-1ae9-4a59-b7c1-8d505519b6d9)
 
 ## Run Tactigon Braccio
+The Braccio is a programmable mechanical arm that mimics the functions of a human arm.
+
 For Tactigon Braccio, You need to have Braccio device inorder to send commands. 
 
 ![0-81753d1c-500-Braccio-Robotico-Tinkerkit-(Kit-di-montaggio)](https://github.com/user-attachments/assets/47bc4b73-e8c7-4dce-840c-97ee79ee35c7)
