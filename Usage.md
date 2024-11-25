@@ -45,6 +45,14 @@ Let's run the scan.py file again to find the mac address of the Tactigon Braccio
 
 TODO: add a screen shot with a braccio device mac address
 
+After copied the Mac address, go to examples -> braccio folder and you will find app.py file inside the braccio folder.
+
+Replace the mac address to BRACCIO_MAC
+- Execute the **app.py** program
+- You will see Connected on the terminal after successfullt connected to device.
+
+![image](https://github.com/user-attachments/assets/9482e3f2-1312-4a62-b0e6-39f8666389b1)
+
 ### How to control Tactigon Braccio with Tactigon Skin device?
 
 By connecting the Tactigon Skin to the Braccio via Bluetooth, users can control the Braccio arm using specific gestures made with their hands. This setup opens up innovative ways to operate the arm, making it accessible and interactive.
