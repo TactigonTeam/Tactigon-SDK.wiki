@@ -28,4 +28,7 @@ After copied the Mac address, go to **examples -> speech** folder and you will f
 
 ## Run Tactigon Braccio
 For Tactigon Braccio, You need to have Braccio device inorder to send commands. 
+
+![0-81753d1c-500-Braccio-Robotico-Tinkerkit-(Kit-di-montaggio)](https://github.com/user-attachments/assets/47bc4b73-e8c7-4dce-840c-97ee79ee35c7)
+
 [Back to Home](Home)
