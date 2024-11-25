@@ -1,3 +1,5 @@
+The Tactigon Skin is a device that recognizes hand gestures and finger movements, allowing users to interact with various technologies in an intuitive way.
+
 ## Scan for Tactigon Skin
 Before run any tactigon python files, we need to find the mac address of the Tactigon Skin device.
 
