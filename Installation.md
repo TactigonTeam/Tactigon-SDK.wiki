@@ -38,6 +38,7 @@ You can install all the Tactigon libraries into your Virtual Environment.
 ```
 pip install tactigon-gear
 pip install tactigon-speech
+pip install tactigon_arduino_braccio
 ```
 
 [Back to Home](Home)
