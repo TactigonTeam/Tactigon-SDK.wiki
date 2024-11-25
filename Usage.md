@@ -9,7 +9,7 @@ Before run any tactigon python files, we need to find the mac address of the Tac
 
 ![image](https://github.com/user-attachments/assets/487612bb-d632-4fb3-b24a-f475db8aa69c)
 
-## Run Tactigon Gear
+## Tactigon Gear
 After copied the Mac address, go to **examples -> gesture** folder and you will find **app.py** file inside the gesture folder.
 
 - Replace the mac addre to TSKIN_MAC 
@@ -18,7 +18,7 @@ After copied the Mac address, go to **examples -> gesture** folder and you will 
 
 ![image](https://github.com/user-attachments/assets/6f015dfa-098a-4090-934d-32fb6da88091)
 
-## Run Tactigon Speech
+## Tactigon Speech
 After copied the Mac address, go to **examples -> speech** folder and you will find **app.py** file inside the speech folder.
 
 - Replace the mac addre to TSKIN_MAC 
@@ -28,7 +28,7 @@ After copied the Mac address, go to **examples -> speech** folder and you will f
 
 ![image](https://github.com/user-attachments/assets/88e7e5f5-1ae9-4a59-b7c1-8d505519b6d9)
 
-## Run Tactigon Braccio
+## Tactigon Braccio
 The Braccio is a programmable mechanical arm that mimics the functions of a human arm.
 
 For Tactigon Braccio, You need to have Braccio device inorder to send commands. 
@@ -41,7 +41,21 @@ Let's run the scan.py file again to find the mac address of the Tactigon Braccio
 - Run the **scan.py** file and you will see all the mac addresses for each Tactigon Braccio device.
 - Copy the mac address.
 
+### Run Tactigon Braccio
 TODO: add a screen shot with a braccio device mac address
 
+### Run Tactigon Braccio with Tactigon Skin device
+
+By connecting the Tactigon Skin to the Braccio via Bluetooth, users can control the Braccio arm using specific gestures made with their hands. This setup opens up innovative ways to operate the arm, making it accessible and interactive.
+
+Here are some of the gestures and their corresponding actions:
+
+- SINGLE_TAP - Controls the opening and closing of the robotic gripper.
+- UP GESTURE - Moves the arm up within the Z axis. 
+- DOWN GESTURE - Moves the arm down within the Z axis. 
+- TWIST GESTURE - Rotates the Braccio wrist.
+- TAP_AND_HOLD - Moves the arm within the XY directions, by combination of the base and shoulder.
+
+- CIRCLE GESTURE - Terminate the Program.
 
 [Back to Home](Home)
