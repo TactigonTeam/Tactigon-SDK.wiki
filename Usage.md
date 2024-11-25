@@ -3,7 +3,7 @@ The Tactigon Skin is a device that recognizes hand gestures and finger movements
 ## Scan for Tactigon Skin
 Before run any tactigon python files, we need to find the mac address of the Tactigon Skin device.
 
-- Go to the **examples** folder and here you will see a pyton script for search Tactigon Skin devices.
+- Go to the **examples** folder and here you will see a pyton script (scan.py) for search Tactigon Skin devices.
 - Run the **scan.py** file and you will see all the mac addresses for each Tactigon Skin device.
 - Copy the mac address.
 
@@ -37,7 +37,7 @@ For Tactigon Braccio, You need to have Braccio device inorder to send commands.
 
 Let's run the scan.py file again to find the mac address of the Tactigon Braccio device.
 
-- Go to the **examples** folder and here you will see a pyton script for search Tactigon Braccio devices.
+- Go to the **examples** folder and here you will see a pyton script (scan.py) for search Tactigon Braccio devices.
 - Run the **scan.py** file and you will see all the mac addresses for each Tactigon Braccio device.
 - Copy the mac address.
 
