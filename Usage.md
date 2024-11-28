@@ -10,7 +10,7 @@ Before running any tactigon python files, we need to find the Mac address of the
 ![image](https://github.com/user-attachments/assets/487612bb-d632-4fb3-b24a-f475db8aa69c)
 
 ## Tactigon Gear
-After copying the Mac address, go to **examples -> gesture** folder and you will find **app.py** file inside the gesture folder.
+After copying the Mac address, go to **examples -> gesture** folder and you will find [app.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/gear/app.py)  file inside the gesture folder.
 
 - Modify the file by adding Braccio Mac address
 - Execute the program 
@@ -19,7 +19,7 @@ After copying the Mac address, go to **examples -> gesture** folder and you will
 ![image](https://github.com/user-attachments/assets/6f015dfa-098a-4090-934d-32fb6da88091)
 
 ## Tactigon Speech
-After copying the Mac address, go to **examples -> speech** folder and you will find **app.py** file inside the speech folder.
+After copying the Mac address, go to **examples -> speech** folder and you will find [app.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/speech/app.py)  file inside the speech folder.
 
 - Replace the mac address to TSKIN_MAC 
 - Execute the program 
