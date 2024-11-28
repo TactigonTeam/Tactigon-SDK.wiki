@@ -66,6 +66,6 @@ Here are some of the gestures and their corresponding actions:
 - TAP_AND_HOLD - Moves the arm within the XY directions, by combination of the base and shoulder.
 - CIRCLE GESTURE - Terminate the Program.
 
-After copying the Mac address, go to examples -> braccio folder and you will find the tskin_braccio.py file [Link for python file](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/tskin_braccio.py).
+After copying the Mac address, go to examples -> braccio folder and you will find the **tskin_braccio.py** file [Link for python file](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/tskin_braccio.py).
 
 [Back to Home](Home)
