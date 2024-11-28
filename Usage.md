@@ -63,8 +63,8 @@ Here are some of the gestures and their corresponding actions:
 - UP GESTURE - Moves the arm up within the Z axis. 
 - DOWN GESTURE - Moves the arm down within the Z axis. 
 - TWIST GESTURE - Rotates the Braccio wrist.
-- CIRCLE GESTURE - Terminate the Program.
 - TAP_AND_HOLD - Moves the arm within the XY directions, by combination of the base and shoulder.
+- CIRCLE GESTURE - Terminate the Program.
 
 After copying the Mac address, go to examples -> braccio folder and you will find the [tskin_braccio.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/tskin_braccio.py) file.
 
