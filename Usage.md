@@ -72,4 +72,6 @@ After copying the Mac address, go to examples -> braccio folder and you will fin
 - Execute the **tskin_braccio.py** program
 - You will see Connected both TSkin and Braccio on the terminal after successfully connecting to the device.
 
+![image](https://github.com/user-attachments/assets/90f27bcd-3ca4-4ceb-977a-4eb0128a815d)
+
 [Back to Home](Home)
