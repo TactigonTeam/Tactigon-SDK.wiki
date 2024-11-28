@@ -43,7 +43,7 @@ Let's run the scan.py file again to find the mac address of the Tactigon Braccio
 
 ###  How to control Tactigon Braccio?
 
-TODO: add a screen shot with a braccio device mac address
+![image](https://github.com/user-attachments/assets/dc76fa47-929f-4b68-9df5-3a71e8a5fadc)
 
 After copied the Mac address, go to examples -> braccio folder and you will find app.py file inside the braccio folder.
 
