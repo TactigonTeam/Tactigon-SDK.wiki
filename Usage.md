@@ -45,7 +45,7 @@ Let's rerun the scan.py file to find the mac address of the Tactigon Braccio dev
 
 ###  How to control Tactigon Braccio?
 
-After copying the Mac address, go to examples -> braccio folder and you will find the app.py file inside the braccio folder [Link for python file](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/app.py).
+After copying the Mac address, go to examples -> braccio folder and you will find the app.py [Link for python file](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/app.py).
 
 - Modify the file by adding Braccio Mac address
 - Execute the **app.py** program
@@ -64,7 +64,8 @@ Here are some of the gestures and their corresponding actions:
 - DOWN GESTURE - Moves the arm down within the Z axis. 
 - TWIST GESTURE - Rotates the Braccio wrist.
 - TAP_AND_HOLD - Moves the arm within the XY directions, by combination of the base and shoulder.
-
 - CIRCLE GESTURE - Terminate the Program.
+
+After copying the Mac address, go to examples -> braccio folder and you will find the tskin_braccio.py file [Link for python file](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/tskin_braccio.py).
 
 [Back to Home](Home)
