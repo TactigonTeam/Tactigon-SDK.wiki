@@ -37,7 +37,7 @@ For Tactigon Braccio, You need to have Braccio device in order to send commands.
 
 Let's rerun the scan.py file to find the mac address of the Tactigon Braccio device.
 
-- Go to the **examples** folder and here you will see a python script (scan.py) for searching Tactigon Braccio devices.
+- Go to the **examples** folder and here you will see a python script [scan.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/scan.py) for searching Tactigon Braccio devices.
 - Run the **scan.py** file and you will see all the Mac addresses for each Tactigon Braccio device.
 - Copy the mac address.
 
