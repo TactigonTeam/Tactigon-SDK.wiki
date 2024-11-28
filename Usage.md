@@ -3,7 +3,7 @@ The Tactigon Skin is a device that recognizes hand gestures and finger movements
 ## Scan for Tactigon Skin
 Before running any tactigon python files, we need to find the Mac address of the Tactigon Skin device.
 
-- Go to the **examples** folder and here you will see a Python script (scan.py) for searching Tactigon Skin devices [Link to scan.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/scan.py)
+- Go to the **examples** folder and here you will see a Python script [scan.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/scan.py) for searching Tactigon Skin devices 
 - Run the **scan.py** file and you will see all the Mac addresses for each Tactigon Skin device.
 - Copy the mac address.
 
@@ -45,7 +45,7 @@ Let's rerun the scan.py file to find the mac address of the Tactigon Braccio dev
 
 ###  How to control Tactigon Braccio?
 
-After copying the Mac address, go to examples -> braccio folder and you will find the app.py [Link for python file](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/app.py).
+After copying the Mac address, go to examples -> braccio folder and you will find the [app.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/app.py).
 
 - Modify the file by adding Braccio Mac address
 - Execute the **app.py** program
@@ -66,7 +66,7 @@ Here are some of the gestures and their corresponding actions:
 - CIRCLE GESTURE - Terminate the Program.
 - TAP_AND_HOLD - Moves the arm within the XY directions, by combination of the base and shoulder.
 
-After copying the Mac address, go to examples -> braccio folder and you will find the **tskin_braccio.py** file [Link for python file](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/tskin_braccio.py).
+After copying the Mac address, go to examples -> braccio folder and you will find the [tskin_braccio.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/braccio/tskin_braccio.py) file.
 
 - Modify the file by adding Braccio and TSkin Mac addresses 
 - Execute the **tskin_braccio.py** program
