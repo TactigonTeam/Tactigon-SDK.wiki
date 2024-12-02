@@ -1,7 +1,7 @@
 The Tactigon Skin is a device that recognizes hand gestures and finger movements, allowing users to interact with various technologies in an intuitive way.
 
 ## Scan for Tactigon Skin
-Before running any tactigon python files, we need to find the Mac address of the Tactigon Skin device.
+Before running any Tactigon python files, we need to find the Mac address of the Tactigon Skin device.
 
 - Go to the **examples** folder and here you will see a Python script [scan.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/scan.py) for searching Tactigon Skin devices 
 - Run the **scan.py** file and you will see all the Mac addresses for each Tactigon Skin device.
@@ -37,7 +37,7 @@ For Tactigon Braccio, You need to have Braccio device in order to send commands.
 
 Let's rerun the scan.py file to find the mac address of the Tactigon Braccio device.
 
-- Go to the **examples** folder and here you will see a python script [scan.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/scan.py) for searching Tactigon Braccio devices.
+- Go to the **examples** folder and here you will see a Python script [scan.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/scan.py) for searching Tactigon Braccio devices.
 - Run the **scan.py** file and you will see all the Mac addresses for each Tactigon Braccio device.
 - Copy the mac address.
 
@@ -73,5 +73,29 @@ After copying the Mac address, go to examples -> braccio folder and you will fin
 - You will see Connected both TSkin and Braccio on the terminal after successfully connecting to the devices.
 
 ![image](https://github.com/user-attachments/assets/90f27bcd-3ca4-4ceb-977a-4eb0128a815d)
+
+### How do you run Tactigon Test Flask app?
+
+This web application allows you to test all functions related to Tactigon Skin device. 
+
+Let's go over how to set up your environment to run the application
+
+First, we need the Mac address of the Tactigon Skin device. therefore let's rerun the scan.py file.
+- Go to the **examples** folder and here you will see a Python script [scan.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/scan.py) for searching Tactigon Skin devices.
+- Run the **scan.py** file and you will see all the Mac addresses for each Tactigon device.
+- Copy the mac address.
+- Go to the **examples -> flask** folder and you will find the [app.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/flask/app.py) file.
+- Modify the file by adding the TSkin Mac address
+
+![image](https://github.com/user-attachments/assets/8221993c-075a-4e7e-9d28-d96dfa189aed)
+
+- Now open the terminal or run the app.py file directly. You can see the **Starting application test on 127.0.0.1:5001** message on the terminal.
+
+![image](https://github.com/user-attachments/assets/32598c8e-65cc-4f56-8847-7bd328715a50)
+
+- Now type the URL on the web browser `http://localhost:5001/`
+- Whenever you want to stop the application, press any button on the keyboard to terminate the program.
+
+![image](https://github.com/user-attachments/assets/79fc9f4a-583a-4364-889d-70634ba488db)
 
 [Back to Home](Home)
