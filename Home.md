@@ -14,6 +14,7 @@ Tactigon SDK enables the wearable device Tactigon Skin to connect to your python
     - [4.1. Tactigon Gear](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Usage#tactigon-gear)
     - [4.2. Tactigon Speech](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Usage#tactigon-speech)
     - [4.3. Tactigon Braccio](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Usage#tactigon-braccio)
+    - [4.4. Tactigon Test Web Application](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Usage#how-do-you-run-tactigon-test-flask-app)
   - [5. Licensing](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Licensing)
   - [6. Tactigon Skin](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Tactigon-Skin)
   - [7. Tactigon CLI instructions](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Tactigon-Cli)
