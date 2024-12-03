@@ -89,7 +89,7 @@ First, we need the Mac address of the Tactigon Skin device. therefore let's reru
 
 ![image](https://github.com/user-attachments/assets/8221993c-075a-4e7e-9d28-d96dfa189aed)
 
-- Now open the terminal or run the app.py file directly. You can see the **Starting application test on 127.0.0.1:5001** message on the terminal.
+- Now open the terminal and execute the app.py file or run the app.py file directly (VS Code). You can see the **Starting application test on 127.0.0.1:5001** message on the terminal.
 
 ![image](https://github.com/user-attachments/assets/32598c8e-65cc-4f56-8847-7bd328715a50)
 
