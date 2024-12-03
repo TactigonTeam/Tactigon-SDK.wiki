@@ -76,9 +76,17 @@ After copying the Mac address, go to examples -> braccio folder and you will fin
 
 ### How do you run Tactigon Test Flask app?
 
-This web application allows you to test all functions related to Tactigon Skin device. 
+This web application allows you to test all features related to Tactigon Skin device. 
 
 Let's go over how to set up your environment to run the application
+
+You can install all the libraries into your virtual environment.
+
+```
+pip install flask==3.0.3
+pip install Flask-SocketIO==5.4.1
+pip install gevent==24.2.1
+```
 
 First, we need the Mac address of the Tactigon Skin device. therefore let's rerun the scan.py file.
 - Go to the **examples** folder and here you will see a Python script [scan.py](https://github.com/TactigonTeam/Tactigon-SDK/blob/main/examples/scan.py) for searching Tactigon Skin devices.
