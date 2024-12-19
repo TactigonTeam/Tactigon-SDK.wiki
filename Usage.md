@@ -101,7 +101,7 @@ First, we need the Mac address of the Tactigon Skin device. therefore let's reru
 
 ![image](https://github.com/user-attachments/assets/32598c8e-65cc-4f56-8847-7bd328715a50)
 
-- Now type the URL on the web browser and type `http://localhost:5001/`
+- Now open your internet web browser and type `http://localhost:5001/`
 - Whenever you want to stop the application, press any button on the keyboard to terminate the program.
 
 ![image](https://github.com/user-attachments/assets/79fc9f4a-583a-4364-889d-70634ba488db)
