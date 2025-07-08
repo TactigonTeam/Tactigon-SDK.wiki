@@ -1,6 +1,6 @@
 Welcome to the Tactigon SDK Wiki.
 
-Tactigon SDK enables the wearable device Tactigon Skin to connect to your python project using Bluetooth Low Energy.
+Tactigon Software Developer Kit enables the wearable device Tactigon Skin to connect to your python project using Bluetooth Low Energy.
 
 # Content
 - [Tactigon SDK](https://github.com/TactigonTeam/Tactigon-SDK/wiki/Home)
